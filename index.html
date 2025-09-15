@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Making Brands — Digital Marketing (Retrospect Demo)</title>
+  <meta name="description" content="Data-driven performance marketing for e-commerce brands — demo site built with Retrospect style.">
+  <style>
+    :root{--bg:#0b0b0b;--muted:#6b6b6b;--accent:#ff7a18;--card:#0f0f0f;--glass:rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:linear-gradient(180deg,#060606 0%, #0b0b0b 100%);color:#eaeaea;line-height:1.5}
+    header{background:linear-gradient(90deg, rgba(0,0,0,0.6), rgba(0,0,0,0.3));backdrop-filter:blur(4px);position:sticky;top:0;z-index:50;border-bottom:1px solid rgba(255,255,255,0.03)}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:44px;height:44px;background:linear-gradient(135deg,var(--accent),#ffb07a);border-radius:8px;display:flex;align-items:center;justify-content:center;color:#111;font-weight:700}
+    nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+    nav a{color:inherit;text-decoration:none;font-weight:600;font-size:0.95rem}
+    .hero{padding:64px 0;display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center}
+    .hero h1{font-size:2.2rem;margin:0 0 12px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .btn{display:inline-block;background:var(--accent);color:#111;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:700}
+    .card{background:var(--card);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+    .service{padding:18px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);min-height:130px}
+    .service h4{margin:0 0 8px}
+    .stats{display:flex;gap:12px;margin-top:22px}
+    .stat{background:var(--glass);padding:12px;border-radius:8px;text-align:center;flex:1}
+    .case-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:22px}
+    .case{display:flex;gap:14px;align-items:center}
+    .case img{width:92px;height:64px;object-fit:cover;border-radius:8px}
+    section{padding:48px 0}
+    .about{display:flex;gap:28px;align-items:center}
+    footer{padding:28px 0;border-top:1px solid rgba(255,255,255,0.03);color:var(--muted)}
+    /* contact form */
+    form input, form textarea{width:100%;padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit;margin-bottom:12px}
+    form button{background:var(--accent);border:none;color:#111;padding:12px 16px;border-radius:8px;font-weight:700}
+    /* responsive */
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.services{grid-template-columns:1fr 1fr}.case-grid{grid-template-columns:1fr}.brand .hide-sm{display:none}.hero h1{font-size:1.6rem}}
+    @media (max-width:520px){nav ul{display:none}.services{grid-template-columns:1fr}.hero{padding:36px 0}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">
+          <div class="logo">MB</div>
+          <div>
+            <div style="font-weight:800">Making Brands</div>
+            <div style="font-size:0.78rem;color:var(--muted);margin-top:2px">Performance marketing</div>
+          </div>
+        </div>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#cases">Case Studies</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div>
+          <h1>We scale e-commerce brands with ROI-first performance marketing</h1>
+          <p>Data-led ad campaigns, conversion optimization and growth strategy — tailored for fast-growing Indian brands.</p>
+          <a class="btn" href="#contact">Get a free consultation</a>
+
+          <div class="stats">
+            <div class="stat">
+              <div style="font-weight:800;font-size:1.2rem">+250%</div>
+              <div style="font-size:0.85rem;color:var(--muted)">Average revenue lift</div>
+            </div>
+            <div class="stat">
+              <div style="font-weight:800;font-size:1.2rem">12x</div>
+              <div style="font-size:0.85rem;color:var(--muted)">Typical ROAS on campaigns</div>
+            </div>
+            <div class="stat">
+              <div style="font-weight:800;font-size:1.2rem">100+</div>
+              <div style="font-size:0.85rem;color:var(--muted)">Campaigns run</div>
+            </div>
+          </div>
+
+          <div style="margin-top:28px" class="card">
+            <strong style="display:block">Quick Offer</strong>
+            <small style="color:var(--muted)">Free 30‑minute marketing audit for the first 10 demo requests.</small>
+          </div>
+        </div>
+
+        <aside class="card">
+          <h3 style="margin-top:0">Our Services</h3>
+          <div class="services">
+            <div class="service">
+              <h4>Paid Ads (Google & Meta)</h4>
+              <p style="color:var(--muted)">ROI-focused search, shopping & social campaigns.</p>
+            </div>
+            <div class="service">
+              <h4>Conversion Rate Optimization</h4>
+              <p style="color:var(--muted)">Landing funnels, A/B tests, checkout improvements.</p>
+            </div>
+            <div class="service">
+              <h4>SEO & Content</h4>
+              <p style="color:var(--muted)">Technical SEO, blog growth and product-page optimization.</p>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="cases">
+        <h2>Case Studies</h2>
+        <div class="case-grid">
+          <div class="card case">
+            <img src="https://images.unsplash.com/photo-1522204506403-3e7e6d4a5b7a?q=80&w=700&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="case">
+            <div>
+              <strong>Brand A — Fashion D2C</strong>
+              <div style="color:var(--muted);font-size:0.92rem">Increased monthly revenue by 210% in 4 months via search + shopping optimizations.</div>
+            </div>
+          </div>
+
+          <div class="card case">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=700&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="case">
+            <div>
+              <strong>Brand B — Electronics</strong>
+              <div style="color:var(--muted);font-size:0.92rem">Reduced CPA by 48% and scaled ROAS to 8x using audience segmentation and bid strategies.</div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="about">
+        <h2>About Us</h2>
+        <div class="about card">
+          <div style="flex:1">
+            <p style="margin-top:0;color:var(--muted)">Making Brands is a small team of growth marketers, analysts and creative strategists focused on e-commerce brands. We combine data, creative testing and automation to drive predictable growth.</p>
+
+            <ul style="color:var(--muted)">
+              <li>Founded: 2024</li>
+              <li>Based in: India</li>
+              <li>Speciality: Performance marketing for mid-market e-commerce</li>
+            </ul>
+          </div>
+          <div style="width:260px">
+            <div style="background:linear-gradient(135deg,var(--accent),#ffb07a);padding:18px;border-radius:10px;color:#111;font-weight:800">Meet the Team</div>
+            <div style="margin-top:12px;color:var(--muted);font-size:0.95rem">Small team. Big results. We prioritize experiments that move the revenue needle.</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services">
+        <h2>Services — What we do</h2>
+        <div class="card">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+            <div>
+              <h4>Performance Ads</h4>
+              <p style="color:var(--muted)">Full-funnel ad strategy for Google Shopping, Search, Facebook & Instagram.</p>
+            </div>
+            <div>
+              <h4>Tracking & Analytics</h4>
+              <p style="color:var(--muted)">Accurate attribution, GTM setup, server-side tracking and dashboards.</p>
+            </div>
+            <div>
+              <h4>Creative & CRO</h4>
+              <p style="color:var(--muted)">Ad creative, landing pages and A/B tests focused on conversion lift.</p>
+            </div>
+            <div>
+              <h4>Growth Strategy</h4>
+              <p style="color:var(--muted)">Roadmaps for scaling paid channels and increasing LTV.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <div class="card" style="display:grid;grid-template-columns:1fr 360px;gap:18px">
+          <div>
+            <p style="color:var(--muted)">Interested in a free demo audit or a quick marketing chat? Send a message and we'll respond within 24 hours (demo site response simulated).</p>
+            <form action="mailto:yourmail@example.com" method="post" enctype="text/plain">
+              <input type="text" name="name" placeholder="Your name" required>
+              <input type="email" name="email" placeholder="Email address" required>
+              <input type="text" name="company" placeholder="Company / Brand (optional)">
+              <textarea name="message" rows="5" placeholder="Tell us about your goals"></textarea>
+              <button type="submit">Send Message</button>
+            </form>
+          </div>
+
+          <aside style="padding:12px;border-radius:8px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent)">
+            <strong>Quick details</strong>
+            <div style="color:var(--muted);margin-top:8px">Email: demo@makingbrands.local<br>Phone: +91 90000 00000<br>Location: Bhopal, India</div>
+            <div style="margin-top:12px">
+              <a class="btn" href="#">Request audit</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center">
+      <div>© 2025 Making Brands — Demo site built with Retrospect-style design</div>
+      <div style="color:var(--muted)">Made for demo • Not for production use</div>
+    </div>
+  </footer>
+</body>
+</html>
